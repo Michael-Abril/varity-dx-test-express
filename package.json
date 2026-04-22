@@ -1,0 +1,14 @@
+{
+  "name": "varity-dx-test-express",
+  "version": "1.0.0",
+  "description": "DX test app - custom Express app for Varity validation",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@varity-labs/sdk": "^2.0.0-beta.11",
+    "express": "^4.22.1"
+  }
+}
